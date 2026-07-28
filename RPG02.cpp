@@ -275,7 +275,7 @@ void Battles(Player* player, Monster* monster, vector<Items>& inventory)
 
 	if (player->getPlayerHp() > 0)
 	{
-		cout << monster->getMonsterName() << "(사망)\n"
+		cout << monster->getMonsterName() << "(사망) \n"
 			<< "==================================== \n"
 			<< "★ 전투 승리! \n"
 			<< monster->getMonsterName() << "의 " << droppedItem.getItemName() << " 획득!\n"
@@ -312,10 +312,10 @@ int main()
 	while (player == nullptr)
 	{
 		int jobNum;
-		cout << "< 전직 시스템 >\n";
-		cout << playerName << "님, 직업을 선택해주세요!\n";
-		cout << "1. 전사   2. 마법사   3. 도적   4. 궁수\n";
-		cout << "선택: ";
+		cout << "< 전직 시스템 >\n"
+		<< playerName << "님, 직업을 선택해주세요!\n"
+		<< "1. 전사   2. 마법사   3. 도적   4. 궁수\n"
+		<< "선택: ";
 		jobNum = InputNumber(1, 4);
 		switch (jobNum)
 		{
